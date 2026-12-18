@@ -4,5 +4,5 @@
 /**
  * 
  */
-module Proyecto_Programacion {
+module Proyecto_Programacion_Detective {
 }
