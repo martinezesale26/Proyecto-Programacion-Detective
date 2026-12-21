@@ -15,7 +15,29 @@ public class consola {
 		System.out.println("Pulsa 6 para acceder a la Zona del Creador");
 		}
 	
-	public void mostrarSospechoso
+	public void mostrarSospechoso (Sospechoso [] lista, int cantidad) {
+		for (int i=0; i< cantidad; i++) {
+			System.out.println(lista[i]);
+		}
+	}
+	
+	public void mostrarPistas() {
+		System.out.println("===================");
+		System.out.println("   PISTA DEL CASO  ");
+		System.out.println("===================");
+		System.out.println("El culpable no tiene coartada");
+		System.out.println("Fue visto en el Patio");
+	}
+	
+	public void mostraResultado(boolean ganador, Usuario jugador) {
+		if (ganador== true) {
+			System.out.println("  ¡FELICIDADES, HAS GANADO EL CASO!");
+	        System.out.println("  Has atrapado al culpable (+30 puntos).");
+		}else {
+			System.out.println("  HAS PERDIDO... ESE NO ERA EL CULPABLE.");
+	        System.out.println("  El criminal sigue suelto (-25 puntos).");
+		}
+	}
 
 	public void consolaCreador(int opcion) {
 		System.out.println("Pulsa 1 para ver lista de participantes");
