@@ -8,10 +8,10 @@ public class Datos_Sospechoso {
 	public Datos_Sospechoso() {
 		super();
 	}
-	public Datos_Sospechoso(Sospechoso[] listaSospechoso, int numSospechoso) {
+	public Datos_Sospechoso(Sospechoso[] listaSospechoso) {
 		super();
 		this.listaSospechoso = listaSospechoso;
-		this.numSospechoso = numSospechoso;
+		this.numSospechoso=0;
 	} 
 	
 	public void  Sospechoso(){
