@@ -6,6 +6,12 @@ public class Usuario {
 	private int id;
 	private int puntos;
 	
+	public Usuario(String nombre, int id, int puntos) {
+		super();
+		this.nombre = nombre;
+		this.id = id;
+		this.puntos = puntos; //Empiezan con mil puntos
+	}
 	public Usuario(String nombre, int id) {
 		super();
 		this.nombre = nombre;

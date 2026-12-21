@@ -1,19 +1,20 @@
 package model;
 
 public class Sospechoso {
-	private String nombre;
 	private int id;
+	private String nombre;
 	private String lugar;
 	private boolean cuartada;
 	private boolean culpable;
-	public Sospechoso(String nombre, int id, String lugar, boolean cuartada, boolean culpable) {
+	public Sospechoso(int id, String nombre, String lugar, boolean cuartada, boolean culpable) {
 		super();
-		this.nombre = nombre;
 		this.id = id;
+		this.nombre = nombre;
 		this.lugar = lugar;
 		this.cuartada = cuartada;
 		this.culpable = culpable;
 	}
+
 	public String getNombre() {
 		return nombre;
 	}
