@@ -25,5 +25,14 @@ public class Crud_Usuario {
 		}
 		return null;
 	}
+	
+	public boolean actualizarUsuario(int id, String nuevoNombre) {
+        Usuario u = buscarUsuario(id);
+        if (u != null) {
+            u.setNombre(nuevoNombre);
+            return true;
+        }
+        return false;
+    }
 
 }
