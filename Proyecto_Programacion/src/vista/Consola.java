@@ -1,9 +1,9 @@
 package vista;
 import model.Sospechoso;
 import model.Usuario;
-public class consola {
+public class Consola {
 	
-	public void consolaPrincipal(Usuario actual) {
+	public void consolaPrincipal() {
 		System.out.println("===========================================");
 		System.out.println("            JUEGO DE DETECTIVE             ");
 		System.out.println("===========================================");
@@ -13,6 +13,7 @@ public class consola {
 		System.out.println("Pulsa 4 para jugar al Juego de las Adivinanzas");
 		System.out.println("Pulsa 5 para jugar al Juego de Dichos Españoles");
 		System.out.println("Pulsa 6 para acceder a la Zona del Creador");
+		System.out.println("Pulsa 0 para salir");
 		}
 	
 	public void mostrarSospechoso (Sospechoso [] lista, int cantidad) {

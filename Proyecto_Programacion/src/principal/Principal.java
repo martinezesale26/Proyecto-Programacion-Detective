@@ -1,24 +1,53 @@
 package principal;
-import utilidades.Leer;
+import model.Sospechoso;
+import model.Usuario;
 import controller.Controller_Puntos;
 import controller.Controller_Sospechoso;
 import crud.Crud_Sospechoso;
 import crud.Crud_Usuario;
-import datos.Datos_Usuario;
 import datos.Datos_Sospechoso;
-import model.Usuario;
-import model.Sospechoso;
-import vista.consola; 
+import datos.Datos_Usuario;
+import utilidades.Leer;
+import vista.Consola; 
 public class Principal {
-
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		int opcion=0; 
-		consola c=new consola(); 
-		do {
-		c.consolaCreador(opcion);
-		}while(opcion!=0); 
-		
-	}
-
+		Datos_Usuario datosUsu= new Datos_Usuario();
+		Datos_Sospechoso datosSos= new Datos_Sospechoso();
+		Crud_Usuario crudUsu = new Crud_Usuario(datosUsu);
+        Crud_Sospechoso crudDet = new Crud_Sospechoso(datosSos);
+        Controller_Sospechoso ctrlDet = new Controller_Sospechoso();
+        Controller_Puntos ctrlPunt= new Controller_Puntos();
+        Consola vista = new Consola();
+        
+        String nombre;
+        int opcion, id;
+        
+        
+        System.out.println("Bienvenido al Juego de Detectives");
+        System.out.println("Diga su nombre");
+        nombre=Leer.dato();
+        System.out.println("Diga su número de identificación");
+        id=Leer.datoInt();
+        crudUsu.agregarUsuario(new Usuario(id, nombre));
+        
+        do {
+        	vista.consolaPrincipal();
+        	opcion=Leer.datoInt();
+        	
+        	switch (opcion) {
+        	case 1:
+        		 System.out.println("Diga su nombre");
+        	        nombre=Leer.dato();
+        	        System.out.println("Diga su número de identificación");
+        	        id=Leer.datoInt();
+        	        crudUsu.agregarUsuario(new Usuario(id, nombre));
+        	}
+        	
+        }while (opcion!=0);
+        
+        
+        
+        
+}
 }
