@@ -9,8 +9,7 @@ public class Consola {
 		System.out.println("===========================================");
 		System.out.println("Pulsa 1 para agregar un nuevo usuario");
 		System.out.println("Pulsa 2 para actualizar un usuario");
-		System.out.println("Pulsa 3 para jugar al juego" ); 
-		System.out.println("Pulsa 6 para acceder a la Zona del Creador");
+		System.out.println("Pulsa 3 para jugar al Juego del Detective");
 		System.out.println("Pulsa 0 para salir");
 		}
 	

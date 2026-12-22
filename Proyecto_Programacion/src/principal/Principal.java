@@ -48,7 +48,10 @@ public class Principal {
 	        		id=Leer.datoInt();
 	        		System.out.println("Indique el nuevo nombre");
 	        		nombre=Leer.dato();
-	        		crud
+	        		crudUsu.actualizarUsuario(id, nombre);
+	        		break;
+	        	case 3:
+	        		
 	        		
         	}
         	
