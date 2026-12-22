@@ -36,12 +36,19 @@ public class Principal {
         	opcion=Leer.datoInt();
         	
         	switch (opcion) {
-        	case 1:
-        		 System.out.println("Diga su nombre");
-        	        nombre=Leer.dato();
-        	        System.out.println("Diga su número de identificación");
-        	        id=Leer.datoInt();
-        	        crudUsu.agregarUsuario(new Usuario(id, nombre));
+	        	case 1:
+	        		 System.out.println("Diga su nombre");
+	        	        nombre=Leer.dato();
+	        	        System.out.println("Diga su número de identificación");
+	        	        id=Leer.datoInt();
+	        	        crudUsu.agregarUsuario(new Usuario(id, nombre));
+	        	        break;
+	        	case 2:
+	        		System.out.println("Introduzca el número de identificación del ususario que desea cambiar");
+	        		id=Leer.datoInt();
+	        		System.out.println("Indique el nuevo nombre");
+	        		nombre=Leer.dato();
+	        		
         	}
         	
         }while (opcion!=0);
