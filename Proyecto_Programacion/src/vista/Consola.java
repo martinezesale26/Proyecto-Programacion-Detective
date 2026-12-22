@@ -43,5 +43,24 @@ public class Consola {
 		System.out.println("Pulsa 3 el para ver el jugador con más puntos");
 		System.out.println("Pulsa 4 para ver la lista de participantes que tienen más de 3000 puntos");
 	}
+	
+	public void mostrarDescripcionCaso(int casoActual) {
+		System.out.println("---------------------------------------------------------------");
+		System.out.println("                        CASO      "+casoActual);
+		System.out.println("----------------------------------------------------------------");
+		if(casoActual==1) {
+			System.out.println("Han robado un portátil en el centro durante el recreo.");
+			System.out.println("Alguien dejó una huella de barro cerca de la puerta del Patio.");
+		}else if(casoActual==2) {
+			System.out.println("Ha desaparacido el examen final antes de la clase.");
+			System.out.println("El responsable fue visto rondando la zona de la Biblioteca.");
+		}else if(casoActual==3) {
+			System.out.println("Alguien ha saboteado el ordenador del profesor.");
+			System.out.println("El incidente ocurrió justo después de usar el Laboratorio");
+		}
+
+	
+	
+	}
 
 }
