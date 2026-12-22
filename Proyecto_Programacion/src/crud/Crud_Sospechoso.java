@@ -46,5 +46,23 @@ public class Crud_Sospechoso {
 		return resultado;
 	}
 	
+	public Sospechoso [] buscarPorCaso(int numCaso) {
+		int contador=0; 
+		int indice=0; 
+		for(int i=0; i<datos.getNumSospechoso(); i++) {
+			if(datos.getListaSospechoso()[i].getNumCaso()==numCaso) {
+				contador ++; 
+			}
+		}
+		Sospechoso[] resultado=new Sospechoso[contador]; 
+		for (int i=0; i<datos.getNumSospechoso(); i++) {
+			if(datos.getListaSospechoso()[i].getNumCaso()==numCaso) {
+				resultado[indice]=datos.getListaSospechoso()[i]; 
+				indice++; 
+			}
+			
+		}
+		return resultado; 
+	}
 
 }

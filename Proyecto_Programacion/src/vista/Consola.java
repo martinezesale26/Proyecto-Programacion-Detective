@@ -49,6 +49,7 @@ public class Consola {
 		System.out.println("Pulsa 4 para ver la lista de participantes que tienen más de 3000 puntos");
 	}
 	
+<<<<<<< HEAD
 	public void coartadasPrimerCaso() {
 		System.out.println("Ana: Salí un momento al patio a coger aire... no vi ningún portátil ni a nadie más.");
 		System.out.println("Luis: Estuve toda la hora estudiando en la biblioteca, el bibliotecario puede confirmarlo.");
@@ -65,6 +66,25 @@ public class Consola {
 		System.out.println("Sofía: Solo entré un segundo al laboratorio a por mi cargador y salí enseguida. ");
 		System.out.println("Elena: Me quedé en la cafetería escuchando música mientras tomaba un café.");
 		System.out.println("Javier: Estuve recogiendo mis apuntes en el fondo del laboratorio y no toqué el ordenador. ");
+=======
+	public void mostrarDescripcionCaso(int casoActual) {
+		System.out.println("---------------------------------------------------------------");
+		System.out.println("                        CASO      "+casoActual);
+		System.out.println("----------------------------------------------------------------");
+		if(casoActual==1) {
+			System.out.println("Han robado un portátil en el centro durante el recreo.");
+			System.out.println("Alguien dejó una huella de barro cerca de la puerta del Patio.");
+		}else if(casoActual==2) {
+			System.out.println("Ha desaparacido el examen final antes de la clase.");
+			System.out.println("El responsable fue visto rondando la zona de la Biblioteca.");
+		}else if(casoActual==3) {
+			System.out.println("Alguien ha saboteado el ordenador del profesor.");
+			System.out.println("El incidente ocurrió justo después de usar el Laboratorio");
+		}
+
+	
+	
+>>>>>>> c1ac3d1d9b0a642001366e4c38d4978a17171959
 	}
 
 }
