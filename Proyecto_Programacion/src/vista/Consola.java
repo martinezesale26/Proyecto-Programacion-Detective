@@ -43,13 +43,15 @@ public class Consola {
 	}
 
 	public void consolaCreador(int opcion) {
+		System.out.println("============================================================================");
+		System.out.println("                            ZONA DEL CREADOR");
+		System.out.println("============================================================================");
 		System.out.println("Pulsa 1 para ver lista de participantes");
 		System.out.println("Pulsa 2 para buscar partidipante por id");
 		System.out.println("Pulsa 3 el para ver el jugador con más puntos");
 		System.out.println("Pulsa 4 para ver la lista de participantes que tienen más de 3000 puntos");
 	}
 	
-<<<<<<< HEAD
 	public void coartadasPrimerCaso() {
 		System.out.println("Ana: Salí un momento al patio a coger aire... no vi ningún portátil ni a nadie más.");
 		System.out.println("Luis: Estuve toda la hora estudiando en la biblioteca, el bibliotecario puede confirmarlo.");
@@ -66,7 +68,7 @@ public class Consola {
 		System.out.println("Sofía: Solo entré un segundo al laboratorio a por mi cargador y salí enseguida. ");
 		System.out.println("Elena: Me quedé en la cafetería escuchando música mientras tomaba un café.");
 		System.out.println("Javier: Estuve recogiendo mis apuntes en el fondo del laboratorio y no toqué el ordenador. ");
-=======
+	}
 	public void mostrarDescripcionCaso(int casoActual) {
 		System.out.println("---------------------------------------------------------------");
 		System.out.println("                        CASO      "+casoActual);
@@ -81,10 +83,16 @@ public class Consola {
 			System.out.println("Alguien ha saboteado el ordenador del profesor.");
 			System.out.println("El incidente ocurrió justo después de usar el Laboratorio");
 		}
-
+	}
 	
-	
->>>>>>> c1ac3d1d9b0a642001366e4c38d4978a17171959
+	public void mostrarUsuario(Usuario[]lista, int cantidad) {
+		if(cantidad==0) {
+			System.out.println("No hay participantes para mostrar.");
+			return; 
+		}
+		for(int i=0; i<cantidad; i++) {
+			System.out.println(lista[i]);
+		}
 	}
 
 }

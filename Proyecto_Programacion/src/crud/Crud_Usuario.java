@@ -34,5 +34,38 @@ public class Crud_Usuario {
         }
         return false;
     }
+	
+	public Usuario buscarConMasPuntos() {
+		if(datos.getNumUsuarios()==0) {
+			return null; 
+		}
+		Usuario max=datos.getListaUsuarios()[0]; 
+		for (int i=0; i<datos.getNumUsuarios(); i++) {
+			if(datos.getListaUsuarios()[i].getPuntos()>max.getPuntos()) {
+				max=datos.getListaUsuarios()[i]; 
+			}
+		}
+		return max; 
+	}
+	
+	public Usuario [] buscarPorMasDePuntos(int limite) {
+		int contador=0; 
+		int indice=0; 
+		
+		for(int i=0; i<datos.getNumUsuarios(); i++) {
+			if(datos.getListaUsuarios()[i].getPuntos()>limite) {
+				contador++; 
+			}
+		}
+		Usuario[] resultado=new Usuario[limite]; 
+		for(int i=0; i<datos.getNumUsuarios(); i++) {
+			if(datos.getListaUsuarios()[i].getPuntos()>limite) {
+				resultado [indice]=datos.getListaUsuarios()[i]; 
+				indice++; 
+			}
+			
+		}
+		return resultado; 
+	}
 
 }

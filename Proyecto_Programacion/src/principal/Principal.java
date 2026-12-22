@@ -51,6 +51,55 @@ public class Principal {
 	        		crudUsu.actualizarUsuario(id, nombre);
 	        		break;
 	        	case 3:
+	        		break; 
+	        	case 4: 
+	        		int opcionCreador; 
+	        		int opcionBol; 
+	        		boolean cuartada; 
+	        		boolean culpable; 
+	        		int numCaso; 
+	        		do {
+	        			vista.consolaCreador(opcionCreador);
+	        			opcionCreador=Leer.datoInt(); 
+	        			switch(opcionCreador){
+	        			case 1: 
+	        				System.out.println("Introduce el ID del nuevo sospechoso");
+	        				System.out.println("Introduce el nombre");
+	        				System.out.println("Introduce el lugar");
+	        				System.out.println("¿Tiene cuartada?(1=Sí //2=No)");
+	        				opcionBol=Leer.datoInt(); 
+	        				if(opcionBol==1) {
+	        					cuartada=true; 
+	        				}else {
+	        					cuartada=false; 
+	        				}
+	        				System.out.println("¿Es culpable?(1=Sí // 2=No)");
+	        				opcionBol=Leer.datoInt(); 
+	        				if(opcionBol==1) {
+	        					culpable=true; 
+	        				}else {
+	        					culpable=false; 
+	        				}
+	        				System.out.println("¿A qué caso pertenece?(1,2 o 3");
+	        				numCaso=Leer.datoInt();
+	        				System.out.println(); 
+	        				break; 
+	        			case 2: 
+	        				break; 
+	        			case 3:
+	        				break; 
+	        			case 4: 
+	        				break; 
+	        			case 5: 
+	        				break; 
+	        			case 0: 
+	        				break; 
+	        			default: 
+	        				break; 
+	        				
+	        			}
+	        		}while(opcionCreador=0); 
+	        		break; 
 	        		
 	        		
         	}
