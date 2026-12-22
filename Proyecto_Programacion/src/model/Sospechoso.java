@@ -14,7 +14,6 @@ public class Sospechoso {
 		this.cuartada = cuartada;
 		this.culpable = culpable;
 	}
-
 	public String getNombre() {
 		return nombre;
 	}
