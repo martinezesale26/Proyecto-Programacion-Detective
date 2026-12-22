@@ -5,9 +5,6 @@ import model.Sospechoso;
 public class Datos_Sospechoso {
 	private Sospechoso []  listaSospechoso= new Sospechoso [10]; 
 	private int numSospechoso;
-	public Datos_Sospechoso() {
-		super();
-	}
 	public Datos_Sospechoso(Sospechoso[] listaSospechoso) {
 		super();
 		this.listaSospechoso = listaSospechoso;
@@ -44,7 +41,7 @@ public class Datos_Sospechoso {
 				+ numSospechoso + "]";
 	}
 	
-	public DatosSospechoso() {
+	public Datos_Sospechoso() {
 		//CASO 1
 		listaSospechoso[0]=new Sospechoso(1,"Ana", "Patio", false, true, 1); 
 		listaSospechoso[1]=new Sospechoso(2, "Luis", "Biblioteca", true, false, 1);
