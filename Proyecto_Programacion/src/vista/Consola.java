@@ -84,5 +84,21 @@ public class Consola {
 			System.out.println("El incidente ocurrió justo después de usar el Laboratorio");
 		}
 	}
+	
+	public void mostrarPistasPorCaso(int casoActual) {
+		System.out.println("==============================================");
+	    System.out.println("        PISTAS DEL CASO " + casoActual + "    ");
+		System.out.println("==============================================");
+	    if (casoActual == 1) {
+	        System.out.println("1. Alguien vio al culpable en el Patio.");
+	        System.out.println("2. El culpable NO tiene una coartada confirmada.");
+	    } else if (casoActual == 2) {
+	        System.out.println("1. El culpable pasó por el Patio durante el incidente.");
+	        System.out.println("2. Es una persona cuyo nombre empieza por L.");
+	    } else if (casoActual == 3) {
+	        System.out.println("1. El sabotaje ocurrió en el Laboratorio.");
+	        System.out.println("2. El culpable se marchó con prisa después de entrar (no se quedó recogiendo apuntes).");
+	    }
+	}
 
 }
