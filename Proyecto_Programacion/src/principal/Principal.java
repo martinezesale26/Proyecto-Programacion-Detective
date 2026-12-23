@@ -15,13 +15,15 @@ public class Principal {
 		Datos_Usuario datosUsu= new Datos_Usuario();
 		Datos_Sospechoso datosSos= new Datos_Sospechoso();
 		Crud_Usuario crudUsu = new Crud_Usuario(datosUsu);
-        Crud_Sospechoso crudDet = new Crud_Sospechoso(datosSos);
-        Controller_Sospechoso ctrlDet = new Controller_Sospechoso();
+        Crud_Sospechoso crudSos = new Crud_Sospechoso(datosSos);
+        Controller_Sospechoso ctrlSos = new Controller_Sospechoso();
         Controller_Puntos ctrlPunt= new Controller_Puntos();
         Consola vista = new Consola();
         
         String nombre;
-        int opcion, id;
+        int opcion, id, idAcusado;
+        int casoActual=1, totalCasos=3;
+        boolean ganador;
         
         
         System.out.println("Bienvenido al Juego de Detectives");
@@ -30,7 +32,7 @@ public class Principal {
         System.out.println("Diga su número de identificación");
         id=Leer.datoInt();
         crudUsu.agregarUsuario(new Usuario(id, nombre));
-        
+        Usuario jugadorActual= new Usuario(id, nombre);
         do {
         	vista.consolaPrincipal();
         	opcion=Leer.datoInt();
@@ -41,7 +43,7 @@ public class Principal {
 	        	        nombre=Leer.dato();
 	        	        System.out.println("Diga su número de identificación");
 	        	        id=Leer.datoInt();
-	        	        crudUsu.agregarUsuario(new Usuario(id, nombre));
+	        	       crudUsu.agregarUsuario(new Usuario(id, nombre));
 	        	        break;
 	        	case 2:
 	        		System.out.println("Introduzca el número de identificación del ususario que desea cambiar");
@@ -51,6 +53,7 @@ public class Principal {
 	        		crudUsu.actualizarUsuario(id, nombre);
 	        		break;
 	        	case 3:
+<<<<<<< HEAD
 	        		break; 
 	        	case 4: 
 	        		int opcionCreador; 
@@ -105,6 +108,48 @@ public class Principal {
 	        		break; 
 	        		
 	        		
+=======
+	        		do {
+	        		vista.menuJuego();
+	        		opcion=Leer.datoInt();
+	        		switch (opcion) {
+		        		case 1:
+		        			vista.mostrarDescripcionCaso(casoActual);
+		        			break;
+		        		case 2:
+		        			Sospechoso[] caso= crudSos.buscarPorCaso(casoActual);
+		        			vista.mostrarSospechoso(caso, caso.length, casoActual);
+		        			break;
+		        		case 3:
+		        			ctrlSos.usarPista(jugadorActual);
+		        			vista.mostrarPistasPorCaso(casoActual);
+		        			break;
+		        		case 4:
+		        			System.out.println("Pulsa el id del sospechoso al que acusas");
+		        			idAcusado=Leer.datoInt();
+		        			Sospechoso acusado= crudSos.buscarSospechoso(idAcusado);
+		        			
+		        			ganador= ctrlSos.comprobarAcusacion(acusado, jugadorActual);
+		        			
+		        			if(ganador) {
+		        				if(casoActual < totalCasos) {
+		        					casoActual++;
+		        					System.out.println("¡Pasa al siguiente nivel!");
+		        				}else {
+		        					System.out.println("¡Has completado todos los casos!");
+		        					System.out.println("ERES TODO UN DETECTIVE");
+		        					opcion=0;
+		        				}
+		        			}
+		        			break;
+		        		case 0:
+		        			System.out.println("Volviendo al menú principal");
+		        			break;
+		        			default:
+		        				System.out.println("Opción no valida");		
+	        		}
+	        		}while (opcion!=0);
+>>>>>>> 3473b99070e2498496c5b5a4a6399336063a5d02
         	}
         	
         }while (opcion!=0);

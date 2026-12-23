@@ -13,9 +13,12 @@ public class Consola {
 		System.out.println("Pulsa 0 para salir");
 		}
 	
-	public void mostrarSospechoso (Sospechoso [] lista, int cantidad) {
+	public void mostrarSospechoso (Sospechoso [] lista, int cantidad, int casoActual) {
 		for (int i=0; i< cantidad; i++) {
-			System.out.println(lista[i]);
+			if (lista[i].getNumCaso() == casoActual) {
+				System.out.println(lista[i]);
+			}
+			
 		}
 	}
 	
@@ -85,6 +88,7 @@ public class Consola {
 		}
 	}
 	
+<<<<<<< HEAD
 	public void mostrarUsuario(Usuario[]lista, int cantidad) {
 		if(cantidad==0) {
 			System.out.println("No hay participantes para mostrar.");
@@ -93,6 +97,22 @@ public class Consola {
 		for(int i=0; i<cantidad; i++) {
 			System.out.println(lista[i]);
 		}
+=======
+	public void mostrarPistasPorCaso(int casoActual) {
+		System.out.println("==============================================");
+	    System.out.println("        PISTAS DEL CASO " + casoActual + "    ");
+		System.out.println("==============================================");
+	    if (casoActual == 1) {
+	        System.out.println("1. Alguien vio al culpable en el Patio.");
+	        System.out.println("2. El culpable NO tiene una coartada confirmada.");
+	    } else if (casoActual == 2) {
+	        System.out.println("1. El culpable pasó por el Patio durante el incidente.");
+	        System.out.println("2. Es una persona cuyo nombre empieza por L.");
+	    } else if (casoActual == 3) {
+	        System.out.println("1. El sabotaje ocurrió en el Laboratorio.");
+	        System.out.println("2. El culpable se marchó con prisa después de entrar (no se quedó recogiendo apuntes).");
+	    }
+>>>>>>> 3473b99070e2498496c5b5a4a6399336063a5d02
 	}
 
 }
