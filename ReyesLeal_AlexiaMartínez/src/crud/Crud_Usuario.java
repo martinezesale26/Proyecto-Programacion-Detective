@@ -57,7 +57,7 @@ public class Crud_Usuario {
 				contador++; 
 			}
 		}
-		Usuario[] resultado=new Usuario[limite]; 
+		Usuario[] resultado=new Usuario[contador]; 
 		for(int i=0; i<datos.getNumUsuarios(); i++) {
 			if(datos.getListaUsuarios()[i].getPuntos()>limite) {
 				resultado [indice]=datos.getListaUsuarios()[i]; 

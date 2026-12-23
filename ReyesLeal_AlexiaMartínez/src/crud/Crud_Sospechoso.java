@@ -31,14 +31,14 @@ public class Crud_Sospechoso {
 		int indice= 0;
 		
 		for (int i=0; i<datos.getNumSospechoso(); i++) {
-			if(!datos.getListaSospechoso()[i].isCuartada()) {
+			if(!datos.getListaSospechoso()[i].isCoartada()) {
 				contador ++;
 			}
 		}
 		Sospechoso[] resultado= new Sospechoso [contador];
 		
 		for (int i=0; i< datos.getNumSospechoso(); i++) {
-			if(!datos.getListaSospechoso()[i].isCuartada()) {
+			if(!datos.getListaSospechoso()[i].isCoartada()) {
 				resultado[indice]= datos.getListaSospechoso()[i];
 				indice++;
 			}

@@ -5,10 +5,7 @@ import model.Usuario;
 public class Datos_Usuario {
 	private Usuario [] listaUsuarios=new Usuario[15]; 
 	private int numUsuarios; 
-	
-	public Datos_Usuario() {
-		super();
-	}
+
 	
 
 	public Datos_Usuario(Usuario[] listaUsuarios, int numUsuarios) {
@@ -45,7 +42,7 @@ public class Datos_Usuario {
 	}
 
 
-	public void Usuarios() {
+	public Datos_Usuario() {
 		listaUsuarios[0]=new Usuario( 1,"Juan", 1500); 
 		listaUsuarios[1]=new Usuario( 2,"María"); 
 		listaUsuarios[2]=new Usuario(3,"Carlos", 2350); 

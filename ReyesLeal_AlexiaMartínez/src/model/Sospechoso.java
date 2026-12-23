@@ -4,17 +4,20 @@ public class Sospechoso {
 	private int id;
 	private String nombre;
 	private String lugar;
-	private boolean cuartada;
+	private boolean coartada;
 	private boolean culpable;
 	private int numCaso;
-	public Sospechoso(int id, String nombre, String lugar, boolean cuartada, boolean culpable, int numCaso) {
+	private String coartadaFrase;
+	public Sospechoso(int id, String nombre, String lugar, boolean coartada, boolean culpable, int numCaso,
+			String coartadaFrase) {
 		super();
 		this.id = id;
 		this.nombre = nombre;
 		this.lugar = lugar;
-		this.cuartada = cuartada;
+		this.coartada = coartada;
 		this.culpable = culpable;
 		this.numCaso = numCaso;
+		this.coartadaFrase = coartadaFrase;
 	}
 	public int getId() {
 		return id;
@@ -34,11 +37,11 @@ public class Sospechoso {
 	public void setLugar(String lugar) {
 		this.lugar = lugar;
 	}
-	public boolean isCuartada() {
-		return cuartada;
+	public boolean isCoartada() {
+		return coartada;
 	}
-	public void setCuartada(boolean cuartada) {
-		this.cuartada = cuartada;
+	public void setCoartada(boolean coartada) {
+		this.coartada = coartada;
 	}
 	public boolean isCulpable() {
 		return culpable;
@@ -52,13 +55,16 @@ public class Sospechoso {
 	public void setNumCaso(int numCaso) {
 		this.numCaso = numCaso;
 	}
+	public String getCoartadaFrase() {
+		return coartadaFrase;
+	}
+	public void setCoartadaFrase(String coartadaFrase) {
+		this.coartadaFrase = coartadaFrase;
+	}
 	@Override
 	public String toString() {
-		return "Sospechoso [id=" + id + ", nombre=" + nombre + ", lugar=" + lugar + "]";
+		return "Sospechoso [id=" + id + ", nombre=" + nombre + ", lugar=" + lugar + ", coartadaFrase=" + coartadaFrase + "]";
 	}
-	
-	
-	
 	
 
 }
