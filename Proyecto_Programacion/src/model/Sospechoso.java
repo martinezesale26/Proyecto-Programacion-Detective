@@ -54,8 +54,7 @@ public class Sospechoso {
 	}
 	@Override
 	public String toString() {
-		return "Sospechoso [id=" + id + ", nombre=" + nombre + ", lugar=" + lugar + ", cuartada=" + cuartada
-				+ ", culpable=" + culpable + ", numCaso=" + numCaso + "]";
+		return "Sospechoso [id=" + id + ", nombre=" + nombre + ", lugar=" + lugar + "]";
 	}
 	
 	

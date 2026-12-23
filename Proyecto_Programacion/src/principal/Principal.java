@@ -62,6 +62,7 @@ public class Principal {
 		        			break;
 		        		case 2:
 		        			Sospechoso[] caso= crudSos.buscarPorCaso(casoActual);
+		        			System.out.println("Caso: "+casoActual+"| Sospechosos: "+caso.length);
 		        			vista.mostrarSospechoso(caso, caso.length, casoActual);
 		        			break;
 		        		case 3:
@@ -93,6 +94,10 @@ public class Principal {
 		        				System.out.println("Opción no valida");		
 	        		}
 	        		}while (opcion!=0);
+	        	case 4:
+	        		break;
+	        	case 0:
+	        		
         	}
         	
         }while (opcion!=0);
