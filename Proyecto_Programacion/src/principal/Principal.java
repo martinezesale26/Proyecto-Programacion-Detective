@@ -21,8 +21,9 @@ public class Principal {
         Consola vista = new Consola();
         
         String nombre;
-        int opcion, id;
-        int casoActual=1;
+        int opcion, id, idAcusado;
+        int casoActual=1, totalCasos=3;
+        boolean ganador;
         
         
         System.out.println("Bienvenido al Juego de Detectives");
@@ -68,7 +69,28 @@ public class Principal {
 		        			vista.mostrarPistasPorCaso(casoActual);
 		        			break;
 		        		case 4:
+		        			System.out.println("Pulsa el id del sospechoso al que acusas");
+		        			idAcusado=Leer.datoInt();
+		        			Sospechoso acusado= crudSos.buscarSospechoso(idAcusado);
 		        			
+		        			ganador= ctrlSos.comprobarAcusacion(acusado, jugadorActual);
+		        			
+		        			if(ganador) {
+		        				if(casoActual < totalCasos) {
+		        					casoActual++;
+		        					System.out.println("¡Pasa al siguiente nivel!");
+		        				}else {
+		        					System.out.println("¡Has completado todos los casos!");
+		        					System.out.println("ERES TODO UN DETECTIVE");
+		        					opcion=0;
+		        				}
+		        			}
+		        			break;
+		        		case 0:
+		        			System.out.println("Volviendo al menú principal");
+		        			break;
+		        			default:
+		        				System.out.println("Opción no valida");		
 	        		}
 	        		}while (opcion!=0);
         	}
