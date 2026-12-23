@@ -46,6 +46,9 @@ public class Consola {
 	}
 
 	public void consolaCreador(int opcion) {
+		System.out.println("============================================================================");
+		System.out.println("                            ZONA DEL CREADOR");
+		System.out.println("============================================================================");
 		System.out.println("Pulsa 1 para ver lista de participantes");
 		System.out.println("Pulsa 2 para buscar partidipante por id");
 		System.out.println("Pulsa 3 el para ver el jugador con más puntos");
@@ -84,7 +87,16 @@ public class Consola {
 			System.out.println("El incidente ocurrió justo después de usar el Laboratorio");
 		}
 	}
-	
+
+	public void mostrarUsuario(Usuario[]lista, int cantidad) {
+		if(cantidad==0) {
+			System.out.println("No hay participantes para mostrar.");
+			return; 
+		}
+		for(int i=0; i<cantidad; i++) {
+			System.out.println(lista[i]);
+		}
+	}
 	public void mostrarPistasPorCaso(int casoActual) {
 		System.out.println("==============================================");
 	    System.out.println("        PISTAS DEL CASO " + casoActual + "    ");
