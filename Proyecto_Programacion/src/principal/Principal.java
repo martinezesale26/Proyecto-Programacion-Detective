@@ -58,6 +58,7 @@ public class Principal {
 	        		boolean cuartada; 
 	        		boolean culpable; 
 	        		int numCaso; 
+	        		String cuartada; 
 	        		do {
 	        			vista.consolaCreador(opcionCreador);
 	        			opcionCreador=Leer.datoInt(); 
@@ -82,7 +83,9 @@ public class Principal {
 	        				}
 	        				System.out.println("¿A qué caso pertenece?(1,2 o 3");
 	        				numCaso=Leer.datoInt();
-	        				System.out.println(); 
+	        				System.out.println("Ecriba la frase de su cuartada"); 
+	        				cuartada=Leer.dato(); 
+	        				Crud_Sospechoso.
 	        				break; 
 	        			case 2: 
 	        				break; 
